@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legal — Sleep Sound</title>
+  <meta name="description" content="Privacy Policy and Terms of Service for Sleep Sound: White Noise & Sleep" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #0a0f1e; --navy2: #111827; --card: #141c2e;
+      --blue: #6c9dff; --white: #f0f4ff; --muted: #94a3b8;
+      --green: #34d399; --border: rgba(108,157,255,0.12);
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--navy); color: var(--white);
+      min-height: 100vh; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      padding: 40px 24px;
+    }
+    .logo { font-size: 48px; margin-bottom: 16px; text-align: center; }
+    h1 { font-size: 28px; font-weight: 700; text-align: center; margin-bottom: 6px; }
+    .sub { font-size: 15px; color: var(--muted); text-align: center; margin-bottom: 40px; }
+    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 560px; width: 100%; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 28px 24px; text-decoration: none;
+      transition: border-color .2s;
+    }
+    .card:hover { border-color: var(--blue); }
+    .card-icon { font-size: 28px; margin-bottom: 12px; display: block; }
+    .card h2 { font-size: 17px; font-weight: 600; color: var(--white); margin-bottom: 6px; }
+    .card p { font-size: 13px; color: var(--muted); line-height: 1.5; }
+    .card .arrow {
+      display: inline-block; margin-top: 14px; font-size: 13px;
+      color: var(--blue); font-weight: 500;
+    }
+    footer { margin-top: 40px; font-size: 13px; color: var(--muted); text-align: center; }
+    @media(max-width:480px){ .cards{ grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="logo">🌙</div>
+  <h1>Sleep Sound</h1>
+  <p class="sub">White Noise &amp; Sleep · Legal Documents</p>
+  <div class="cards">
+    <a href="privacy.html" class="card">
+      <span class="card-icon">🔒</span>
+      <h2>Privacy Policy</h2>
+      <p>How we collect, use, and protect your data. What we share and what we don't.</p>
+      <span class="arrow">Read policy →</span>
+    </a>
+    <a href="terms.html" class="card">
+      <span class="card-icon">⚖️</span>
+      <h2>Terms of Service</h2>
+      <p>The rules for using the app, subscription terms, refunds, and your rights.</p>
+      <span class="arrow">Read terms →</span>
+    </a>
+  </div>
+  <footer>
+    <p>Questions? <a href="mailto:support@yourdomain.com" style="color:var(--blue);text-decoration:none">support@yourdomain.com</a></p>
+    <p style="margin-top:6px;">© 2025 Sleep Sound · All rights reserved</p>
+  </footer>
+</body>
+</html>
